@@ -230,20 +230,16 @@ const templates = {
     // { bg1: '#282828ff', bg2: '#282828ff', accent: '#AAAAAA', text: '#ffcfd8ff' },
     // { bg1: '#282828ff', bg2: '#282828ff', accent: '#AAAAAA', text: '#c9ffdeff' },
 
-    // { bg1: '#282828ff', bg2: '#282828ff', accent: '#AAAAAA', text: '#40000dff' },
-    // { bg1: '#282828ff', bg2: '#282828ff', accent: '#AAAAAA', text: '#002d17ff' },
-    // { bg1: '#282828ff', bg2: '#282828ff', accent: '#AAAAAA', text: '#0e003eff' },
-    // { bg1: '#282828ff', bg2: '#282828ff', accent: '#AAAAAA', text: '#380033ff' },
-    // { bg1: '#282828ff', bg2: '#282828ff', accent: '#AAAAAA', text: '#000135ff' },
+    { bg1: '#282828ff', bg2: '#282828ff', accent: '#AAAAAA', text: '#40000dff' },
+    { bg1: '#282828ff', bg2: '#282828ff', accent: '#AAAAAA', text: '#002d17ff' },
+    { bg1: '#282828ff', bg2: '#282828ff', accent: '#AAAAAA', text: '#0e003eff' },
+    { bg1: '#282828ff', bg2: '#282828ff', accent: '#AAAAAA', text: '#380033ff' },
+    { bg1: '#282828ff', bg2: '#282828ff', accent: '#AAAAAA', text: '#000135ff' },
 
     // { bg1: '#282828ff', bg2: '#282828ff', accent: '#AAAAAA', text: '#000364ff' },
     // { bg1: '#282828ff', bg2: '#282828ff', accent: '#AAAAAA', text: '#003c1fff' },
     // { bg1: '#282828ff', bg2: '#282828ff', accent: '#AAAAAA', text: '#4b3400ff' },
-    { bg1: '#282828ff', bg2: '#282828ff', accent: '#AAAAAA', text: '#c50000ff' },
-    { bg1: '#282828ff', bg2: '#282828ff', accent: '#AAAAAA', text: '#9b003bff' },
-    { bg1: '#282828ff', bg2: '#282828ff', accent: '#AAAAAA', text: '#d00050ff' },
-    { bg1: '#282828ff', bg2: '#282828ff', accent: '#AAAAAA', text: '#9f0000ff' },
-
+    // { bg1: '#282828ff', bg2: '#282828ff', accent: '#AAAAAA', text: '#4c005f' },
     // { bg1: '#282828ff', bg2: '#282828ff', accent: '#AAAAAA', text: '#31452c' },
     // { bg1: '#282828ff', bg2: '#282828ff', accent: '#AAAAAA', text: '#3b299d' },
     // { bg1: '#282828ff', bg2: '#282828ff', accent: '#AAAAAA', text: '#6b0325' },
@@ -494,8 +490,8 @@ async function generate(projectName, igusername, campaignId) {
 }
 const projectName = "music_engagement_posts_500"
 
-const igusername = "tr3ndingstories"
-const campaignId = "tr3nd1"
+const igusername = "myfavouriteplaylists"
+const campaignId = "mfp1"
 
 generate(projectName, igusername, campaignId).catch((err) => {
   console.error('Generation failed:', err.message);
