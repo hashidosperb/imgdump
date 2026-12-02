@@ -490,8 +490,8 @@ async function generate(projectName, igusername, campaignId) {
 }
 const projectName = "music_engagement_posts_500"
 
-const igusername = "myfavouriteplaylists"
-const campaignId = "mfp1"
+const igusername = "tr3ndingstories"
+const campaignId = "tr3nd1"
 
 generate(projectName, igusername, campaignId).catch((err) => {
   console.error('Generation failed:', err.message);
